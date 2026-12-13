@@ -33,7 +33,7 @@ class Game:
                 if event.type == pygame.QUIT:
                     running = False
                 if self.check_clicked("sprite", event):
-                    print(self.check_clicked("sprite", event))
+                    self.sprites.get("sprite")[random.randint(0, 2)] = random.randint(0, 255)
                 
                 
                 # Overwrite the mouse sprite every second
