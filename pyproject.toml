@@ -1,7 +1,7 @@
 [project]
 name = "fnaf"
 version = "0.1.0"
-description = "Add your description here"
+description = "FNAF FANGAME"
 readme = "README.md"
 authors = [
     { name = "juan-isreal", email = "joneswestberg@gmail.com" }
